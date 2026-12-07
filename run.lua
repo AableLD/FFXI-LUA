@@ -55,7 +55,7 @@ end
 	sets.JA['Liement'] = {body="Futhark Coat +3",hands="Kurys gloves",legs="Erilaz leg guards +3",feet="Erilaz greaves +3"}
 	sets.JA['Battuta'] = {head="Fu. Bandeau +4",hands="Kurys gloves",legs="Erilaz leg guards +3"}
 	sets.JA['Embolden'] = {back="Evasionist's Cape"}
-	sets.JA['Vivacious Pulse'] = {head="Erilaz Galea +2",hands="Kurys gloves",legs="Runeist Trousers",ring2="Globidonta Ring",feet="Erilaz greaves +3"}
+	sets.JA['Vivacious Pulse'] = {head="Erilaz Galea +3",hands="Kurys gloves",legs="Runeist Trousers",ring2="Globidonta Ring",feet="Erilaz greaves +3"}
 	sets.JA['Rayke'] = {feet="Futhark Boots +4",hands="Kurys gloves"}
 	
 	sets.JA['Lunge'] = {ammo="Pemphredo Tathlum",
@@ -81,7 +81,7 @@ end
 	
 	sets.TP.Reg = {
 ammo="Yamarang",
-    head="Fu. Bandeau +4",
+    head="Erilaz Galea +3",
     body="Runeist Coat +4",
     hands="Erilaz Gauntlets +2",
     legs="Eri. Leg Guards +3",
@@ -98,7 +98,7 @@ ammo="Yamarang",
 	
 	sets.TP.HAcc = {
     ammo="Yamarang",
-    head="Fu. Bandeau +4",
+    head="Erilaz Galea +3",
     body="Runeist Coat +4",
     hands="Erilaz Gauntlets +2",
     legs="Eri. Leg Guards +3",
@@ -114,7 +114,7 @@ ammo="Yamarang",
 	
 	sets.TP.PDT = {
     ammo="Yamarang",
-    head="Fu. Bandeau +4",
+    head="Erilaz Galea +3",
     body="Runeist Coat +4",
     hands="Erilaz Gauntlets +2",
     legs="Eri. Leg Guards +3",
@@ -129,7 +129,7 @@ ammo="Yamarang",
 }	
 	sets.TP.PDTA ={
      ammo="Yamarang",
-    head="Fu. Bandeau +4",
+    head="Erilaz Galea +3",
     body="Runeist Coat +4",
     hands="Erilaz Gauntlets +2",
     legs="Eri. Leg Guards +3",
@@ -438,7 +438,7 @@ ammo="Yamarang",
 				
 	sets.precast.FC.Divine = set_combine(sets.precast.FC,{legs="Runeist Trousers +2"})
 	
-	sets.precast.FC.Refresh = set_combine(sets.precast.FC.Enhancing,{head="Erilaz Galea +2"})
+	sets.precast.FC.Refresh = set_combine(sets.precast.FC.Enhancing,{head="Erilaz Galea +3"})
 	
 	--Phalanx Utility--
 	sets.Utility = {}
@@ -477,7 +477,7 @@ ammo="Staunch Tathlum +1",
 
 	sets.Utility.Blue = {
 	ammo="Sapience Orb",
-    head="Rune. Bandeau +2",
+    head="Erilaz Galea +3",
     body="Erilaz Surcoat +2",
     hands={ name="Leyline Gloves", augments={'Accuracy+15','Mag. Acc.+15','"Mag.Atk.Bns."+15','"Fast Cast"+3',}},
     legs="Eri. Leg Guards +3",

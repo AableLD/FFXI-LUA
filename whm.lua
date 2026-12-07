@@ -225,7 +225,7 @@ sets.precast.WS["Realmrazer"] ={
     sub="Ammurapi Shield",
     ammo="Staunch Tathlum +1",
     head="Inyanga Tiara +2",
-    body="Piety Bliaut +1",
+    body="Piety Bliaut +3",
     hands="Ebers Mitts +2",
     legs="Th. Pant. +3",
     feet="Theo. Duckbills +3",
@@ -387,7 +387,7 @@ sets.midcast.Curaga = {
 
     sets.midcast["Cursna"] = sets.midcast.Cursna
 
-sets.precast.JA["Benediction"] = {body = "Piety Bliaut +1",}
+sets.precast.JA["Benediction"] = {body = "Piety Bliaut +3",}
 
 sets.midcast["Impact"] = sets.midcast.Impact
 

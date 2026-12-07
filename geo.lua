@@ -108,23 +108,23 @@ function init_gear_sets()
     -- Start Artifact
     Geomancy_Head = "Geomancy Galero"    
     Geomancy_Body = "Geomancy Tunic +2"
-    Geomancy_Hands = "Geomancy Mitaines +2"
+    Geomancy_Hands = "Geomancy Mitaines +4"
     Geomancy_Legs = "Geomancy Pants +2"
     Geomancy_Feet = "Geomancy Sandals +2"
     -- End Artifact (Other pieces on slip)
     -- Start Relic
     Bagua_Head = "Bagua Galero"
     Bagua_Body = "Bagua Tunic"
-    Bagua_Hands = "Bagua Mitaines +3"
-    Bagua_Legs = "Bagua Pants +1"
+    Bagua_Hands = "Bagua Mitaines +4"
+    Bagua_Legs = "Bagua Pants +3"
     Bagua_Feet = "Bagua Sandals +3"
     -- End Relic (Other pieces on slip)
     -- Start Empy
     Azimuth_Head = "Azimuth Hood +3"
-    Azimuth_Body = "Azimuth Coat +2"
+    Azimuth_Body = "Azimuth Coat +3"
     Azimuth_Hands = "Azimuth Gloves +2"
     Azimuth_Legs = "Azimuth Tights +2"
-    Azimuth_Feet = "Azimuth Gaiters +2"
+    Azimuth_Feet = "Azimuth Gaiters +3"
     Azimuth_Earring = "Azimuth Earring +1"
     -- End Empy
 
@@ -139,10 +139,10 @@ function init_gear_sets()
     sets.DT = {
     range="Dunna",
     head="Azimuth Hood +3",
-    body="Azimuth Coat +2",
+    body="Azimuth Coat +3",
     hands="Azimuth Gloves +2",
     legs="Azimuth Tights +2",
-    feet="Azimuth Gaiters +2",
+    feet="Azimuth Gaiters +3",
     neck="Bathy Choker +1",
     waist="Null Belt",
     left_ear="Alabaster Earring",
@@ -174,7 +174,7 @@ function init_gear_sets()
     head="Amalric Coif +1",
     body={ name="Merlinic Jubbah", augments={'Pet: Phys. dmg. taken -2%','Phys. dmg. taken -2%','"Fast Cast"+6',}},
     hands="Azimuth Gloves +2",
-    legs="Geomancy_Legs",
+    legs=Geomancy_Legs,
     feet="Merlinic Crackows",
     neck="Voltsurge Torque",
     waist="Embla Sash",
@@ -182,7 +182,7 @@ function init_gear_sets()
     right_ear="Etiolation Earring",
     left_ring="Murky Ring",
     right_ring="Kishar Ring",
-    back="Geomancy_Cape",
+    back=Geomancy_Cape,
     }
     
     -- Weaponskill sets
@@ -228,7 +228,7 @@ function init_gear_sets()
         ring1="Defending Ring", -- Used for DT
         ring2="Murky Ring", -- Used for DT
         hands=Geomancy_Hands, 
-        body="Vedic Coat", -- Used for conserve MP
+        body="Azimuth coat +3", -- Used for conserve MP
         legs="Nyame Flanchard", -- Used for DT
         feet=Azimuth_Feet,
         waist="Null Belt", -- We use this for the regen/M.Eva instead of wasting inventory on a small amount of conserve MP.
@@ -277,7 +277,7 @@ function init_gear_sets()
     }
 
     sets.magic_burst = set_combine(sets.midcast['Elemental Magic'], {
-        -- hands="Bagua Mitaines +3",
+        -- hands="Bagua Mitaines +4",
         ring1="Mujin Band",
     })
 
@@ -411,21 +411,21 @@ function init_gear_sets()
 
     -- Idle sets
     sets.idle = {
-        main="Bolelabunga", 
-	sub="Genmei Shield",
-	back="Null Shawl",
-        range="Dunna",
+        main="Bolelabunga",
+    sub="Genmei Shield",
+    range="Dunna",
     head="Azimuth Hood +3",
-    body="Azimuth Coat +2",
-    hands="Azimuth Gloves +2",
-    legs="Azimuth Tights +2",
-    feet="Azimuth Gaiters +2",
+    body="Azimuth Coat +3",
+    hands="Bagua Mitaines +4",
+    legs="Nyame Flanchard",
+    feet="Azimuth Gaiters +3",
     neck="Bathy Choker +1",
     waist="Carrier's Sash",
     left_ear="Alabaster Earring",
     right_ear={ name="Azimuth Earring +1", augments={'System: 1 ID: 1676 Val: 0','Mag. Acc.+11','Damage taken-3%',}},
     left_ring="Murky Ring",
     right_ring="Shneddick Ring",
+    back="Solemnity Cape",
     }
 
     -- .Pet sets are for when Luopan is present.
@@ -434,8 +434,8 @@ function init_gear_sets()
     sub="Genmei Shield",
     range="Dunna",
     head="Azimuth Hood +3",
-    body="Azimuth Coat +2",
-    hands="Geo. Mitaines +2",
+    body="Azimuth Coat +3",
+    hands="Geo. Mitaines +4",
     legs="Nyame Flanchard",
     feet="Bagua Sandals +3",
     neck="Bagua Charm +1",
